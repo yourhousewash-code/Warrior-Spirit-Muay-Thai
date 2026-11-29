@@ -29,7 +29,7 @@
     <h1 id="outH">Log in</h1>
     <div id="gBox" hidden></div>
     <form id="logForm" class="panel">
-      <label for="le">Email<input id="le" type="email" autocomplete="email" required></label>
+      <label for="le">Email<input id="le" data-voice type="email" autocomplete="email" required></label>
       <label for="lp">Password<input id="lp" type="password" autocomplete="current-password" required></label>
       <p class="err" id="lerr" role="alert" hidden></p>
       <div data-human id="lHuman"></div>
@@ -38,9 +38,9 @@
       <p class="vnote" id="movedOut" hidden></p>
     </form>
     <form id="regForm" class="panel" hidden>
-      <label for="rn">Your name<input id="rn" autocomplete="name" required></label>
-      <label for="rm">Mobile<input id="rm" type="tel" autocomplete="tel" required></label>
-      <label for="re">Email<input id="re" type="email" autocomplete="email" required></label>
+      <label for="rn">Your name<input id="rn" data-voice autocomplete="name" required></label>
+      <label for="rm">Mobile<input id="rm" data-voice type="tel" autocomplete="tel" required></label>
+      <label for="re">Email<input id="re" data-voice type="email" autocomplete="email" required></label>
       <label for="rp">Choose a password<input id="rp" type="password" autocomplete="new-password" minlength="8" required></label>
       <p class="err" id="rerr" role="alert" hidden></p>
       <label class="hp" aria-hidden="true">Leave this empty<input id="rhp" tabindex="-1" autocomplete="off"></label>
@@ -50,7 +50,7 @@
     </form>
     <form id="forgotForm" class="panel" hidden>
       <p class="muted">Enter your email and we’ll send you a link to choose a new password.</p>
-      <label for="fe">Email<input id="fe" type="email" autocomplete="email" required></label>
+      <label for="fe">Email<input id="fe" data-voice type="email" autocomplete="email" required></label>
       <p class="ok" id="fok" role="status" hidden></p>
       <label class="hp" aria-hidden="true">Leave this empty<input id="fhp" tabindex="-1" autocomplete="off"></label>
       <div data-human id="fHuman"></div>
@@ -120,6 +120,7 @@
 </main>
 
 <script src="/assets/human.js"></script>
+<script src="https://turbo.srsprojects.co.uk/voice.js" defer></script>
 <script type="module">
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

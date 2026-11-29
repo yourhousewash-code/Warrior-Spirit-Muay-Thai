@@ -867,13 +867,13 @@ a.tagc{text-decoration:none}
       <form id="enquiry" novalidate>
         <h3>Book your free class or send a message</h3>
         <label class="full" for="enq">What's it about?<select id="enq"><option>Free first class</option><option>Kids class</option><option>Personal training</option><optgroup label="Personal training sessions"><option>PT: Fundamentals</option><option>PT: Fitness Pads</option><option>PT: Technique &amp; Skills</option><option>PT: Fight Camp</option><option>PT: Doubles (2 people)</option><option>PT: Group session</option><option>PT with Jay</option><option>PT with Aaron</option><option>PT with Kian</option></optgroup><option>Fight team</option><option>Membership</option><option>Something else</option></select></label>
-        <label for="name"><span>Name <span class="req" aria-hidden="true">*</span></span><input id="name" autocomplete="name" required aria-required="true"></label>
-        <label for="phone"><span>Phone <span class="req" aria-hidden="true">*</span></span><input id="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" aria-describedby="phoneHint" placeholder="e.g. 07700 900123"><small class="fhint" id="phoneHint" aria-live="polite"></small></label>
-        <label for="email"><span>Email <span class="opt">(optional)</span></span><input id="email" type="email" autocomplete="email"></label>
+        <label for="name"><span>Name <span class="req" aria-hidden="true">*</span></span><input id="name" data-voice autocomplete="name" required aria-required="true"></label>
+        <label for="phone"><span>Phone <span class="req" aria-hidden="true">*</span></span><input id="phone" data-voice type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" aria-describedby="phoneHint" placeholder="e.g. 07700 900123"><small class="fhint" id="phoneHint" aria-live="polite"></small></label>
+        <label for="email"><span>Email <span class="opt">(optional)</span></span><input id="email" data-voice type="email" autocomplete="email"></label>
         <label for="reply">Best way to reply<select id="reply"><option>WhatsApp</option><option>Phone call</option><option>Text</option><option>Email</option></select></label>
         <label for="exp">Experience<select id="exp"><option>None at all</option><option>Under a year</option><option>1 year or more</option><option>Have fought</option></select></label>
-        <label for="when">Best days to train<input id="when" placeholder="e.g. Tue and Thu evenings"></label>
-        <label class="full" for="msg">Message<textarea id="msg" placeholder="Goals, injuries, your child's age, questions"></textarea></label>
+        <label for="when">Best days to train<input id="when" data-voice placeholder="e.g. Tue and Thu evenings"></label>
+        <label class="full" for="msg">Message<textarea id="msg" data-voice placeholder="Goals, injuries, your child's age, questions"></textarea></label>
         <label class="hp" aria-hidden="true">Leave this empty<input id="hpw" tabindex="-1" autocomplete="off"></label>
         <label class="full consent" for="okc"><input type="checkbox" id="okc"> I'm happy for Warrior Spirit to contact me about this enquiry.</label>
         <div class="err" id="err" role="alert" hidden></div>
@@ -1265,6 +1265,8 @@ window.__pub=window.fetch?fetch('/api/site?action=public').then(function(r){retu
 <script src="assets/editable.js" defer></script>
 <script src="/assets/share.js" defer></script>
 <script src="/assets/human.js" defer></script>
+<!-- Speak button on every text box (A-130): SRS's shared script, the browser's own speech-to-text; nothing is sent to SRS. -->
+<script src="https://turbo.srsprojects.co.uk/voice.js" defer></script>
 <script src="/assets/confetti.js" defer></script>
 <script>
 /* Photos and videos that the coaches have changed in their area replace the built-in ones. If nothing was changed (or the request fails) the page stays as it is. */
