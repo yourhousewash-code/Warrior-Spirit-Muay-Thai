@@ -89,3 +89,18 @@ test('sitemap dates come from each page\'s last real change, never from a merge 
   assert.equal(lastmod('/classes'), real('site-src/index.html'), 'section pages take the date of the source page');
   assert.match(readFileSync('tools/build-pages.mjs', 'utf8'), /git log -1 --no-merges/, 'the build skips merge commits');
 });
+
+test('every public text box has a Speak button, and the site lets the microphone work (A-130)', () => {
+  const vercel = JSON.parse(readFileSync('vercel.json', 'utf8'));
+  const header = k => vercel.headers.flatMap(h => h.headers).find(x => x.key === k)?.value || '';
+  assert.match(header('Permissions-Policy'), /microphone=\(self\)/);
+  assert.match(header('Content-Security-Policy-Report-Only'), /script-src[^;]*https:\/\/turbo\.srsprojects\.co\.uk/);
+  for (const f of ['index.html', 'contact.html', 'account.html']) {
+    const html = readFileSync(f, 'utf8');
+    assert.match(html, /<script src="https:\/\/turbo\.srsprojects\.co\.uk\/voice\.js"/, `${f} loads the Speak button`);
+    const boxes = [...html.matchAll(/<(input|textarea)\b[^>]*>/g)].map(m => m[0])
+      .filter(t => !/type="(password|hidden|checkbox|radio|submit|file|range|date|time)"/.test(t) && !/tabindex="-1"/.test(t) && /id="(name|phone|email|when|msg|le|rn|rm|re|fe)"/.test(t));
+    if (f !== 'index.html') assert.ok(boxes.length, `${f} has text boxes`);
+    for (const b of boxes) assert.match(b, /data-voice/, `${f}: ${b}`);
+  }
+});
