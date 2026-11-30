@@ -19,6 +19,7 @@ export async function startFakeUpstash() {
       case 'exists': return a.filter(k => live(k)).length;
       case 'incr': { const e = live(a[0]) || { v: '0' }; e.v = String(Number(e.v) + 1); kv.set(a[0], e); return Number(e.v); }
       case 'expire': { const e = live(a[0]); if (!e) return 0; e.exp = Date.now() + Number(a[1]) * 1000; return 1; }
+      case 'expireat': { const e = live(a[0]); if (!e) return 0; e.exp = Number(a[1]) * 1000; return 1; }
       case 'hset': { const h = hash(a[0]); let n = 0; for (let i = 1; i < a.length; i += 2) { if (!h.has(a[i])) n++; h.set(a[i], String(a[i + 1])); } return n; }
       case 'hget': return live(a[0])?.v.get?.(a[1]) ?? null;
       case 'mget': return a.map(k => { const e = live(k); return e && typeof e.v === 'string' ? e.v : null; });

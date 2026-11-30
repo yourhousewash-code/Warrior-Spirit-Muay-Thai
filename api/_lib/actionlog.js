@@ -4,7 +4,7 @@
    How: core.js wraps the database client with logged(), so every write command (set, hset, hdel, del, zadd and the rest)
    is sent together with one log line, in a single trip to the database. Each API file is wrapped with withLog(), which
    remembers the request, so the log line knows who is acting.
-   Kept: one list per month (`audit:YYYY-MM`), 400 days; the nightly copy takes it off-site with everything else.
+   Kept: one list per month (`audit:YYYY-MM`), deleted 400 days after the month began (no line kept longer); the nightly copy takes it off-site with everything else.
    Never kept: passwords (even scrambled), two-step secrets and codes, sign-in and reset links, calendar feed links, the
    Google Drive key, short-lived keys (rate limits, locks) and the monthly spam counts. Edits made directly in the Upstash console are not seen:
    the rule is no console edits to live data.
@@ -95,7 +95,9 @@ async function write(db, cmd, args) {
   const p = db.pipeline(), month = monthKey();
   p[cmd](...args);
   for (const e of entries) p.rpush(month, e);
-  p.expire(month, KEEP_SECONDS);
+  /* Each month's list is deleted 400 days after the month began, so no line is kept longer than 400 days (privacy page). */
+  const start = new Date(); start.setUTCDate(1); start.setUTCHours(0, 0, 0, 0);
+  p.expireat(month, Math.floor(start.getTime() / 1000) + KEEP_SECONDS);
   const out = await p.exec({ keepErrors: true });
   if (out.slice(1).some(x => x.error)) console.error('action log: a line was not saved', out.slice(1).find(x => x.error).error);
   if (out[0].error) throw new Error(String(out[0].error));
