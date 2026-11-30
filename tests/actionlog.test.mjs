@@ -59,7 +59,9 @@ test('action log: a deletion keeps the whole record; the log is kept 400 days an
   assert.equal(gone.cmd, 'del'); assert.deepEqual(gone.before, [{ id: 'pads', name: 'Pads' }]); assert.equal(gone.after, null);
   const [k] = db.keys('audit:');
   assert.match(k, /^audit:\d{4}-\d{2}$/);
-  assert.ok(db.kv.get(k).exp - Date.now() > 399 * 864e5);
+  const start = new Date(); start.setUTCDate(1); start.setUTCHours(0, 0, 0, 0);
+  assert.equal(db.kv.get(k).exp, start.getTime() + 400 * 864e5, 'deleted 400 days after the month began: no line is kept longer than 400 days');
+  assert.ok(db.kv.get(k).exp > Date.now() + 368 * 864e5, 'and every line is kept at least 368 days');
   const fs = await import('node:fs');
   for (const f of fs.readdirSync('api').filter(f => f.endsWith('.js')).map(f => 'api/' + f).concat(fs.readdirSync('api/_lib').map(f => 'api/_lib/' + f))) {
     const src = fs.readFileSync(f, 'utf8');
