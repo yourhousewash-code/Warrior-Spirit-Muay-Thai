@@ -23,6 +23,7 @@ Goal: the site brings the club new paying members every month, and shows it with
 | 10 | Audit-fix release (branch `audit-fixes-2026-11`): Council C-007 conditions met on the branch; Codex review (A-063) of the request file in The Manor; the club owner's OK on the privacy wording; then Steve's "publish commit …" | Lead; Codex reviews | 15 Nov | Live and checked |
 | 11 | Links plan (A-066): 20 genuine link and mention chances ranked, 2–3 citable pages, batch 1 of outreach drafts | Lead; partner may research | 19 Nov | Plan saved in The Manor with one "yes, send batch 1" line |
 | 12 | Team plan (A-064): social media sub-manager and other future roles | Lead | 20 Nov | Plan saved in The Manor |
+| 13 | A-167 (9 Dec): learn the field deeply. Partner (GPT): from primary sources only (gov.uk, ICO, NSPCC Sport, Google Search Central, supplier docs), check or add to the lead's handbook section 14 (safeguarding and DBS, Children's code, ICO fee, cookies, hosting terms, local search). Mark anything unconfirmed as VIEW, and send findings back as a handoff file here. No member data | Partner, through the lead | Ongoing | A handoff file with checked sources and dates |
 
 ## Orders that apply to the partner
 

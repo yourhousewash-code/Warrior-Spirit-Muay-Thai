@@ -10,7 +10,7 @@
 
 **Related:** SRS Site Factory handbook (how SRS builds sites) and the Turbo handbook (what happens after launch). Neither is linked to this site yet.
 
-**Last updated:** 16 November 2026
+**Last updated:** 9 December 2026 (section 14 added)
 
 ---
 
@@ -85,7 +85,7 @@ The business owns its own accounts. SRS accounts use `steve@srsprojects.co.uk`. 
 | Account | Owner / who can get in | Notes |
 |---|---|---|
 | Domain `warriorspiritmuaythai.co.uk` | Registered at names.co.uk. Steve has the login | Points at Vercel. The `.com` is thought to belong to Jay (unconfirmed). SRS rule (Steve, 6 Nov 2026): client domains go on Cloudflare; the move is planned (wanted next, item 2) |
-| GitHub | `yourhousewash-code` (Steve), private repo `Warrior-Spirit-Muay-Thai`. Pushes to `main` deploy automatically | Remote updated to the capitalised name on 6 Nov 2026 |
+| GitHub | `yourhousewash-code` (Steve's personal account), **public** repo `Warrior-Spirit-Muay-Thai` (checked 9 Dec 2026; it was created public on 23 Oct, and the plan is to make it private with the move off Vercel, WS-011). Pushes to `main` deploy automatically | Remote updated to the capitalised name on 6 Nov 2026 |
 | Vercel (hosting) | Steve's account | Settings and secrets live in Vercel → Project → Settings → Environment Variables |
 | Upstash Redis (database) | Linked through Vercel | Holds accounts, bookings, classes, hours and site content |
 | Vercel Blob (file storage) | Linked through Vercel | Holds uploaded photos and videos |
@@ -199,7 +199,7 @@ Checked against the SRS standards on 1 Nov 2026. "Verified" means checked on the
 
 | Standard | Status | Notes |
 |---|---|---|
-| Code in GitHub, auto-deploys | **Done** | Private repo, deploys from `main` |
+| Code in GitHub, auto-deploys | **Done** | Public repo (see section 4), deploys from `main` |
 | Business details in one settings file | **To do** | Typed through the pages, JSON-LD, footer and privacy page |
 | Agreed engine (Astro on Cloudflare) | **n/a for now** | Custom Vercel build. Patterns to carry across later: owner editing, photo library, coach area, booking |
 | Every form sends, test enquiry arrived | **Done** | Steve confirmed 5 Nov 2026 that enquiries are arriving at warriorspirit@gmail.com |
@@ -364,3 +364,54 @@ Questions for Steve. Nothing here has been filled in as if it were true.
 10. Should any of the 10 AI pictures be replaced by real photos? (They are now labelled as illustrations.)
 11. ~~Terms and accessibility wording~~ Confirmed by Steve on 4 Nov 2026; the photo opt-out is now built. Was: Please check the new terms and accessibility pages. Things I wrote without being told: members can ask to be left out of photos and videos; a coach can cancel a session and the customer is emailed; some videos have no captions; replies within 5 working days. Is each true?
 12. ~~Whether the Photo library tile should be blue.~~ Settled 3 Nov 2026: one red Photos & videos tile (everyone uses it), with the owner tabs inside blue.
+
+## 14. Field knowledge (order A-167)
+
+What this site's lead has learnt about its own field, from first-hand sources, in its own words. **Facts here are not legal or financial advice** (the lead is not a lawyer or financial adviser): anything about law or money is for Steve to decide. **VIEW** marks anything not confirmed from a primary source. Public sources only; no member data was used.
+
+### 14.1 Children in sport (safeguarding and DBS)
+- **DBS level for coaches of kids' classes.** A coach who teaches children is eligible for an Enhanced DBS check with a Children's Barred List check when the "period condition" is met; if they teach children less often, an Enhanced check without the barred list. (GOV.UK, *DBS checks in sport: working with children*, updated 2 Dec 2026; checked 9 Dec 2026.)
+- **Change from 1 September 2026:** the "supervision" rule was removed from the definition of regulated activity with children in England and Wales. Anyone who teaches, trains or instructs children on more than 3 days in any 30-day period (or once overnight, 2am to 6am) is in regulated activity even if someone else supervises them. GOV.UK names "assistant coaches who are supervised by a head coach" as affected. (GOV.UK news, published 4 Aug 2026, updated 4 Sep 2026; checked 9 Dec 2026.)
+- **What the NSPCC's sport unit expects of martial arts clubs:**
+  - a club welfare officer, "the designated person for safeguarding";
+  - concerns reported in line with the national governing body's policy (there is a code for unaffiliated clubs in England);
+  - "if in doubt, sit them out" for concussion;
+  - children matched by age, size, strength, experience and ability;
+  - welfare planning, risk assessments and medical arrangements for competitions;
+  - never encouraging a child to make or cut weight.
+
+  (NSPCC Sport, *Safeguarding in martial arts*, updated 27 Oct 2026; checked 9 Dec 2026.)
+- **How the site compares:** the Safeguarding page already covers the code of conduct, light contact matched by age and size, no hard sparring, photo consent and drop-off. The **welfare officer**, **every coach DBS checked**, **governing body and insurance** and **parents watching** parts are built but switched off (coach area), waiting for Jay's facts.
+
+### 14.2 Children's code (ICO)
+- The code covers "information society services likely to be accessed by children". A website that only gives information about a real-world business is not one; nor is "an online booking service for an in-person appointment". A small business's site is one if it sells products online. (ICO, *Services covered by this code*; checked 9 Dec 2026.)
+- **For this site:** information pages plus bookings for in-person classes, and accounts for adults only (parents book for children). On the ICO's wording the code is unlikely to apply. **VIEW** until the Legal PA confirms. Keep member accounts adult-only.
+
+### 14.3 Data protection fee (ICO)
+- A controller pays the fee unless it processes personal data **only** for exempt purposes: staff administration; advertising, marketing and PR; accounts and records; not-for-profit purposes; and a few others. Most small organisations pay £52 or £78 a year; not paying can mean a fine of up to £4,350. (ICO, *Exemptions*, *Data protection fee: what you need to do* and *FAQs*; checked 9 Dec 2026.)
+- **For this site:** the club (Jay, sole trader) is the controller. Member accounts, bookings, the coach area and the action log go beyond "advertising" and arguably beyond "accounts and records". **VIEW:** the ICO's self-assessment (ico.org.uk/fee-checker) decides. Until the fee is confirmed paid, no public text says "registered with the ICO" (A-160).
+
+### 14.4 Cookies and similar storage (PECR)
+- There are five exceptions to the consent rule. "Strictly necessary" includes "preventing or detecting fraud" and the security of the user's device, but only while the technology is used solely for that purpose. Statistics and appearance need clear information and a free, simple way to object. (ICO, *What are the exceptions?*, page dated 29 Apr 2026; checked 9 Dec 2026.)
+- **Cloudflare Turnstile** reads IP address, TLS fingerprint, user agent and site key, "strictly necessary for the purpose of detecting and blocking bots". Cloudflare is a processor for bot detection, and a controller for improving its bot detection. (Cloudflare, *Turnstile privacy policy*, updated 18 Jun 2025; checked 9 Dec 2026.)
+- **For this site:** the bot check fits "strictly necessary" on the ICO's wording. Cloudflare's own controller use is already covered by the Legal PA's 20 Nov wording.
+
+### 14.5 Hosting terms
+- Vercel's terms say: "You shall only use the Services under a Hobby plan for your personal or non-commercial use". "Commercial" isn't defined on the page. (Vercel *Terms of Service*, updated 19 Oct 2026; checked 9 Dec 2026.)
+- **For this site:** the club is a business, so the Hobby plan doesn't fit. This confirms WS-011 (move to SRS Cloudflare).
+- The breach log says the repo stays public until then, because Vercel's free plan can't deploy a private repo owned by an organisation. **But this repo's owner is a personal GitHub account** (GitHub API, 9 Dec 2026). **VIEW** (community threads only, not Vercel's own docs): the organisation limit may not apply here.
+
+### 14.6 Local search: structured data
+- Google requires `name` and `address`. It recommends `telephone`, `url` (a working link), `openingHoursSpecification`, `geo` (at least 5 decimal places) and `priceRange` (under 100 characters), and says to use the most specific subtype. `aggregateRating` and `review` are "only recommended for sites that capture reviews about other local businesses". (Google Search Central, *Local business structured data*, updated 8 Sep 2026; checked 9 Dec 2026.)
+- **For this site:** the home page uses `SportsActivityLocation` (a LocalBusiness subtype) with name, address, telephone, `priceRange`, `areaServed` and `sameAs`. It has no `url`, `geo`, `openingHoursSpecification` or `image`. Its `areaServed` lists 11 towns, where section 2 lists 15. No review markup (correct).
+
+### 14.7 Findings (A-167, 9 Dec 2026; for Steve; nothing changed live)
+| # | Problem | Evidence | Fix | Effort |
+|---|---|---|---|---|
+| F1 | The handbook said the repo was private; it is public, and the repo includes this handbook (which mentions FighterBase) and the switch-over code | GitHub API `visibility: public`, 9 Dec | Corrected here. Make the repo private when Steve agrees: with WS-011, or sooner if the personal-account point in 14.5 holds | Steve: one setting; check the next deploy |
+| F2 | Kids' classes: from 1 Sep 2026, supervised assistant coaches on kids' classes are in regulated activity | 14.1 | Before switching on "every coach DBS checked", Jay confirms each coach on kids' classes has an Enhanced check with the Children's Barred List | Jay: a list of names and check dates |
+| F3 | No named welfare officer on the Safeguarding page (switched off) | 14.1; `siteoptions.js` `welfare-officer` off | Jay names one (it can be himself) and how to reach them; an owner switches it on | Low |
+| F4 | Structured data is missing `url`, `geo`, opening hours and `image`; `areaServed` lists 11 towns, not 15 | 14.6 | Add them in `site-src/index.html` (hours from the coach-area settings); red publish | Low |
+| F5 | The ICO fee status for the club is unknown | 14.3 | Jay or Steve runs the ICO self-assessment and records the answer | Steve: 5 minutes |
+
+**Most useful thing learnt:** since 1 September 2026, a supervised assistant coach on kids' classes still needs an Enhanced DBS check with the Children's Barred List if they teach on more than 3 days in 30. So the site's "every coach DBS checked" line must be based on the right level of check.
