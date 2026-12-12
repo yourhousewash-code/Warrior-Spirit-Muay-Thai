@@ -69,7 +69,7 @@ Used the same way everywhere (site, Google, listings).
 9. Colour key in the coach area: red is for everyone on the team, blue with a star stamp is owners only.
 10. Commits to the repo are made as Steve Saunders, with no AI attribution.
 11. **Public pages are built from one source.** Edit `site-src/index.html`, then run `node tools/build-pages.mjs` and commit the generated `index.html`, the section pages (`pt.html`, `classes.html` and so on), `sitemap.xml`, `photo-usage.json` and `api/_lib/photousage.js`. Never edit those generated files by hand.
-12. Computer-made pictures are labelled "Illustration" on the site.
+12. No public page says "illustration", "illustrative" or "for illustration only", in captions, labels, badges or alt text (Steve, A-187, 11 Dec 2026; this replaces the old "Illustration" label). Alt text says what a picture shows, and never presents a made picture as our members, coaches or classes.
 13. Much of the booking, account and coach tooling is expected to move to FighterBase. Spend effort on the public pages, legal pages and speed here, and keep new tooling small.
 14. **Optional, never empty** (Steve, 4 Nov 2026): anything optional can be switched on or off by owners, and nothing on the public site shows as an empty space or "to confirm" wording unless it's a required item. A part with wording to fill in can't be switched on until it's filled in.
 15. **Going live** (Steve, 6 Nov 2026): every push to `main` deploys the live site. In a live session, Steve's go-ahead in chat covers publishing the change discussed (his words are recorded). On wake-ups and unattended runs, changes are built on a branch and wait for Steve's exact "publish <commit>" approval.
@@ -226,7 +226,7 @@ Checked against the SRS standards on 1 Nov 2026. "Verified" means checked on the
 | Terms and accessibility statement | **Done (draft)** | Both added 2 Nov 2026. Wording about photo opt-out, coach cancellations and video captions needs Steve's check (see section 13) |
 | Ltd company details in the footer | **n/a** | Sole trader, not a limited company. Owner's name not shown, by Steve's choice (5 Nov 2026) |
 | Real reviews with their source | **Done** | "4.9 from 100 Google reviews across our Potters Bar and Hoddesdon listings" |
-| Real photos. AI images labelled as illustrations | **Done** | The 10 AI class pictures show an "Illustration" label |
+| Real photos; no "illustration" wording (A-187) | **Built on branch `site-basics-2026-12-12`** | The label script is removed, and so is the terms page sentence about labels (the Legal PA looks before publish). Three made class pictures are still used (wraps, welcome, gear), with neutral alt text |
 | Affiliate disclosure | **n/a** | No affiliate links |
 | https and HSTS | **Done** | Verified: HSTS max-age 63072000 |
 | Frame, nosniff, referrer, permissions headers | **Done** | Verified |
@@ -361,6 +361,24 @@ Questions for Steve. Nothing here has been filled in as if it were true.
 7. Have the coaches changed their starter passwords, and is two-step verification on for the accounts above?
 8. ~~Test enquiry~~ Arriving (5 Nov 2026).
 9. Are the opening hours in the Google-readable business details correct?
-10. Should any of the 10 AI pictures be replaced by real photos? (They are now labelled as illustrations.)
+10. Should the three remaining made class pictures (wraps, welcome, gear) be replaced by Jay's real photos? Since A-187 (11 Dec) they carry no label.
 11. ~~Terms and accessibility wording~~ Confirmed by Steve on 4 Nov 2026; the photo opt-out is now built. Was: Please check the new terms and accessibility pages. Things I wrote without being told: members can ask to be left out of photos and videos; a coach can cancel a session and the customer is emailed; some videos have no captions; replies within 5 working days. Is each true?
 12. ~~Whether the Photo library tile should be blue.~~ Settled 3 Nov 2026: one red Photos & videos tile (everyone uses it), with the owner tabs inside blue.
+
+### 14.8 Site checklist run (A-186, 12 Dec 2026)
+Run by the site's lead over the built pages on `main` 8b77921 (the live build), using a script over the HTML files. A real browser and PageSpeed were not available from the cloud session.
+- **Passed on all 32 public pages:** no noindex; unique titles (30 to 60 characters) and descriptions; exactly one H1; canonical; og:title, og:description, og:image and og:url; alt on every image; robots.txt names the sitemap and blocks only /coach, /account and /api; sitemap lists 36 live URLs; clean slugs; https with HSTS; bare address and vercel.app redirect to www.
+- **Failed, fixed on branch `site-basics-2026-12-12`:**
+  - favicon set (A-208): favicon.ico (16, 32, 48), favicon-96x96.png and /apple-touch-icon.png in the root, linked on every page, made from the club's real badge;
+  - the footer phone number wasn't a link (A-207): it's now tel:;
+  - the "Illustration" label (A-187): removed;
+  - the schema had no url, logo or image, and listed 11 of the 15 towns: all added.
+- **Still open:**
+  - FAQPage schema (waits for the FAQ upgrade approvals);
+  - BreadcrumbList;
+  - og tags on the privacy, terms and accessibility pages;
+  - the favicon.svg (the badge doesn't work as a vector);
+  - Core Web Vitals, broken links and the Rich Results Test (need real tools);
+  - Search Console and Bing owner gaps (A-184);
+  - no analytics;
+  - the site isn't in Turbo.
