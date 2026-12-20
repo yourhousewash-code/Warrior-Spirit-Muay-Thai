@@ -60,3 +60,8 @@ test('the favicon set is in the site root and linked on every page (A-208)', () 
     for (const want of ['href="/favicon.ico"', 'href="/favicon-96x96.png"', 'href="/apple-touch-icon.png"', 'rel="manifest"']) assert.ok(head.includes(want), `${f} lacks ${want}`);
   }
 });
+
+test('no public page says "illustration" (A-187)', () => {
+  const found = pages.filter(f => /illustrat/i.test(noScripts(read(f)).replace(/<[^>]+>/g, ' ')) || /alt="[^"]*illustrat/i.test(read(f)));
+  assert.deepEqual(found, []);
+});
