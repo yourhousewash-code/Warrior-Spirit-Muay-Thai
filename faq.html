@@ -230,7 +230,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;background:rg
 .day{background:var(--ink-2);border-top:4px solid var(--red);padding:16px 14px;display:grid;gap:12px;align-content:start;min-width:0}
 .day h3{font-size:26px}
 .sess{display:grid;gap:1px;padding-top:10px;border-top:1px solid var(--line)}
-.aiw{display:block;position:relative}.ailabel{position:absolute;right:6px;bottom:6px;background:rgba(11,12,16,.8);color:#fff;font:600 11px/1 var(--cond);letter-spacing:.1em;text-transform:uppercase;padding:4px 7px;pointer-events:none;z-index:2}
+
 .pbanner{display:block;width:100%;max-height:300px;object-fit:cover;object-position:center 60%;margin:0 0 24px}
 .sess .simg{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin:0 0 8px;background:var(--ink-2)}
 .sess b{font:700 18px var(--cond);text-transform:uppercase;letter-spacing:.04em}
@@ -1305,20 +1305,5 @@ if(sessionStorage.getItem('ws_edit')==='1'){var s=document.createElement('script
 })();
 </script>
 <script src="/assets/install.js" defer></script>
-<script>
-(function(){
-  /* computer-made pictures are labelled as illustrations */
-  var AI=/photos\/class-(kids|pads|beginners|gym|wraps|welcome|sparring|gear|pt|drills)\.webp/;
-  function mark(img){
-    if(img.__ai||!AI.test(img.getAttribute('src')||''))return;img.__ai=1;
-    var p=img.parentNode,host;
-    if(img.classList.contains('cover')||p.children.length===1){host=p;if(getComputedStyle(p).position==='static')p.style.position='relative'}
-    else{host=document.createElement('span');host.className='aiw';p.insertBefore(host,img);host.appendChild(img)}
-    var l=document.createElement('span');l.className='ailabel';l.textContent='Illustration';host.appendChild(l);
-  }
-  function scan(){[].forEach.call(document.querySelectorAll('img'),mark)}
-  scan();if('MutationObserver' in window)new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
-})();
-</script>
 </body>
 </html>
