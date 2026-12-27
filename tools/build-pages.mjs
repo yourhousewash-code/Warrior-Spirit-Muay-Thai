@@ -142,13 +142,13 @@ function page(v) {
 
 for (const v of starts) writeFileSync(v.key === 'home' ? 'index.html' : `${v.key}.html`, page(v));
 
-// sitemap with real last-changed dates (date of the last commit that touched each source)
+// sitemap with real last-changed dates (date of the last commit that touched each source).
+// Pages marked noindex (/book, /account, /coach) stay out of it (Tester baseline sweep 22 Dec, L2).
 const day = f => { try { return execSync(`git log -1 --no-merges --format=%cs -- ${f}`, { encoding: 'utf8' }).trim() || null; } catch { return null; } };
 const today = new Date().toISOString().slice(0, 10);
 const tpl = day('site-src/index.html') || today;
 const list = [
   ...starts.map(v => [urlOf(v.key), tpl]),
-  ['/book', day('book.html') || today],
   ['/privacy', day('privacy.html') || today],
   ['/terms', day('terms.html') || today],
   ['/accessibility', day('accessibility.html') || today],
