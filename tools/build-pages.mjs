@@ -4,6 +4,7 @@
 //   photo-usage.json (public) and api/_lib/photousage.js (the same map, for the coach area's server code)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { execSync } from 'node:child_process';
+import { faqSchema } from './faq-schema.mjs';
 import { SITE_OPTIONS } from '../api/_lib/siteoptions.js';
 import { SWITCHOVER, switchedOn, fbLink } from '../api/_lib/switchover.js';
 
@@ -137,6 +138,9 @@ function page(v) {
       { '@type': 'ListItem', position: 2, name, item: url }] };
     out = out.replace('</head>', `<script type="application/ld+json">${JSON.stringify(crumbs).replace(/</g, '\\u003c')}</script>\n</head>`);
   }
+  // the questions this page's own section shows, as FAQPage data
+  const at = out.indexOf('<div class="view"'), faq = faqSchema(out.slice(at, out.indexOf('<footer', at)));
+  if (faq) out = out.replace('</head>', `<script type="application/ld+json">${JSON.stringify(faq).replace(/</g, '\\u003c')}</script>\n</head>`);
   return out;
 }
 
