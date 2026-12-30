@@ -129,7 +129,7 @@
       return { title: 'Warrior Spirit fight team', text: 'Our fighters step through the ropes. Warrior Spirit Muay Thai, Potters Bar.', path: '#fight' };
     }, $('#fight-team .cta'));
     var nb = $('.nextband');
-    put(nb, 'Share the free class', function () {
+    put(nb && (nb.querySelector('.wrap') || nb), 'Share the free class', function () {
       return { title: 'Free beginners class', text: 'Free first Muay Thai class, beginners Thursday 7pm at Warrior Spirit, Potters Bar.', path: '#contact' };
     });
   }
