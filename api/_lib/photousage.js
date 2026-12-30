@@ -342,7 +342,7 @@ export const PHOTO_USAGE = [
   "src": "photos/venue.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.iqa0854"
@@ -351,7 +351,7 @@ export const PHOTO_USAGE = [
   "src": "photos/coaches-cheer.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.i195en6v"
@@ -360,7 +360,7 @@ export const PHOTO_USAGE = [
   "src": "photos/pads-2.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.i1nygfoc"
@@ -369,7 +369,7 @@ export const PHOTO_USAGE = [
   "src": "photos/knee.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.i5wv35i-3"
@@ -378,7 +378,7 @@ export const PHOTO_USAGE = [
   "src": "photos/interview.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.i29vrbk"
@@ -387,7 +387,7 @@ export const PHOTO_USAGE = [
   "src": "photos/bag.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.ixy21qr-2"
@@ -396,7 +396,7 @@ export const PHOTO_USAGE = [
   "src": "photos/corner-crowd.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.i1xa3aow"
@@ -405,7 +405,7 @@ export const PHOTO_USAGE = [
   "src": "photos/medal.webp",
   "view": "home",
   "page": "Home page",
-  "place": "Gallery",
+  "place": "Training photos",
   "url": "/",
   "kind": "spot",
   "key": "top.ih317w8-2"
@@ -487,13 +487,13 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/class-gear.webp",
+  "src": "photos/train-banner.webp",
   "view": "classes",
   "page": "Classes page",
   "place": "Simple prices",
   "url": "/classes#prices",
   "kind": "spot",
-  "key": "prices.i3ac2sz"
+  "key": "prices.i144i3e6"
  },
  {
   "src": "photos/pads-kick.webp",
@@ -586,13 +586,13 @@ export const PHOTO_USAGE = [
   "key": "top.iqeufd8"
  },
  {
-  "src": "photos/class-wraps.webp",
+  "src": "photos/train-coaching.webp",
   "view": "fight",
   "page": "Fight team page",
   "place": "We get you ready for fight night",
   "url": "/fight#fight-camp",
   "kind": "spot",
-  "key": "fight-camp.i1jb6g9p"
+  "key": "fight-camp.i130ng8e"
  },
  {
   "src": "photos/wh2-dino-jay-pads-guard.webp",
@@ -629,6 +629,276 @@ export const PHOTO_USAGE = [
   "url": "/fight#fight-camp",
   "kind": "spot",
   "key": "fight-camp.i1cpgdrv"
+ },
+ {
+  "src": "photos/train-01.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1jh9ckp"
+ },
+ {
+  "src": "photos/train-02.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.iv6tgku"
+ },
+ {
+  "src": "photos/train-03.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i14biiuv"
+ },
+ {
+  "src": "photos/train-04.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.ikg5efg"
+ },
+ {
+  "src": "photos/train-05.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1j7syot"
+ },
+ {
+  "src": "photos/train-06.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1eskbb6"
+ },
+ {
+  "src": "photos/train-07.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i15parkr"
+ },
+ {
+  "src": "photos/train-08.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1uogue8"
+ },
+ {
+  "src": "photos/train-09.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1fsb7jl"
+ },
+ {
+  "src": "photos/train-10.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i3mgx3"
+ },
+ {
+  "src": "photos/train-11.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.irkh3ry"
+ },
+ {
+  "src": "photos/train-12.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.ijtes9l"
+ },
+ {
+  "src": "photos/train-13.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.iwjbqco"
+ },
+ {
+  "src": "photos/train-14.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.igyxz63"
+ },
+ {
+  "src": "photos/train-15.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i30wpf6"
+ },
+ {
+  "src": "photos/train-16.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1570sgd"
+ },
+ {
+  "src": "photos/train-17.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.if0gxh8"
+ },
+ {
+  "src": "photos/train-18.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1v34w4v"
+ },
+ {
+  "src": "photos/train-19.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1wctfom"
+ },
+ {
+  "src": "photos/train-20.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1wl8ee2"
+ },
+ {
+  "src": "photos/train-21.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i64f8b7"
+ },
+ {
+  "src": "photos/train-22.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i1pa4azo"
+ },
+ {
+  "src": "photos/train-23.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.i5auaet"
+ },
+ {
+  "src": "photos/train-24.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.iknlohy"
+ },
+ {
+  "src": "photos/train-25.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.ie4lsun"
+ },
+ {
+  "src": "photos/train-26.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.im7efw0"
+ },
+ {
+  "src": "photos/train-27.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.ihujblt"
+ },
+ {
+  "src": "photos/train-28.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.ikeqjbm"
+ },
+ {
+  "src": "photos/train-29.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.infa163"
+ },
+ {
+  "src": "photos/train-30.webp",
+  "view": "videos",
+  "page": "Videos page",
+  "place": "Training photos",
+  "url": "/videos#training-photos",
+  "kind": "spot",
+  "key": "training-photos.ijhg3ap"
  },
  {
   "src": "video/dino-fight-wh2.jpg",
@@ -1163,13 +1433,13 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/class-welcome.webp",
+  "src": "photos/train-welcome.webp",
   "view": "contact",
   "page": "Contact page",
   "place": "Your first class is free",
   "url": "/contact",
   "kind": "spot",
-  "key": "contact.isn134e"
+  "key": "contact.i1q77ftg"
  }
 ];
 export const TIMETABLE_URL = "/classes#timetable";

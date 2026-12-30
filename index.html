@@ -797,6 +797,10 @@ body:has(#menu.open) .wafab{display:none}
   .foot ul{gap:0}
   .foot li a{display:inline-block;padding:8px 0}
 }
+  .shots{columns:4;column-gap:4px}
+  .shots figure{margin:0 0 4px;break-inside:avoid}
+  .shots img{display:block;width:100%;height:auto}
+  @media (max-width:760px){.shots{columns:2}}
 </style>
 </head>
 <body>
@@ -1040,6 +1044,7 @@ body:has(#menu.open) .wafab{display:none}
   </section>
 
   <section class="band flush" aria-label="Gallery">
+    <div class="wrap"><div class="fnhead"><div class="stack"><span class="kick">In the gym</span><h2>Training photos</h2></div><a class="btn ghost" href="/videos">See them all →</a></div></div>
     <div class="gallery">
       <div class="photo"><img src="photos/venue.webp" alt="Fight night venue with the ring set up" loading="lazy"></div>
       <div class="photo"><img src="photos/coaches-cheer.webp" alt="Coaches cheering from ringside" loading="lazy"></div>
