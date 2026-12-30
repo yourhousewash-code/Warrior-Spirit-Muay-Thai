@@ -67,6 +67,54 @@ export const PHOTO_USAGE = [
   "kind": "carousel"
  },
  {
+  "src": "photos/train-hero-kick.webp",
+  "view": "home",
+  "page": "Home page",
+  "place": "Warrior Spirit in pictures",
+  "url": "/#slides",
+  "kind": "carousel"
+ },
+ {
+  "src": "photos/train-hero-bow.webp",
+  "view": "home",
+  "page": "Home page",
+  "place": "Warrior Spirit in pictures",
+  "url": "/#slides",
+  "kind": "carousel"
+ },
+ {
+  "src": "photos/train-hero-punch.webp",
+  "view": "home",
+  "page": "Home page",
+  "place": "Warrior Spirit in pictures",
+  "url": "/#slides",
+  "kind": "carousel"
+ },
+ {
+  "src": "photos/train-hero-pushkick.webp",
+  "view": "home",
+  "page": "Home page",
+  "place": "Warrior Spirit in pictures",
+  "url": "/#slides",
+  "kind": "carousel"
+ },
+ {
+  "src": "photos/train-hero-bag.webp",
+  "view": "home",
+  "page": "Home page",
+  "place": "Warrior Spirit in pictures",
+  "url": "/#slides",
+  "kind": "carousel"
+ },
+ {
+  "src": "photos/train-hero-ring.webp",
+  "view": "home",
+  "page": "Home page",
+  "place": "Warrior Spirit in pictures",
+  "url": "/#slides",
+  "kind": "carousel"
+ },
+ {
   "src": "img/logo.webp",
   "view": "home",
   "page": "Home page",
@@ -455,7 +503,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-kick.webp",
+  "src": "photos/train-hero-pushkick.webp",
   "view": "classes",
   "page": "Classes page",
   "place": "Find your programme",
@@ -463,7 +511,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-1.webp",
+  "src": "photos/train-wide-wheelbarrow.webp",
   "view": "classes",
   "page": "Classes page",
   "place": "Find your programme",
@@ -479,7 +527,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-1.webp",
+  "src": "photos/train-wide-block.webp",
   "view": "classes",
   "page": "Classes page",
   "place": "Find your programme",
@@ -505,13 +553,13 @@ export const PHOTO_USAGE = [
   "key": "pt.iqqlt4"
  },
  {
-  "src": "photos/pads-2.webp",
+  "src": "photos/train-wide-block.webp",
   "view": "pt",
   "page": "Personal training page",
   "place": "Fundamentals",
   "url": "/pt#pt-fund",
   "kind": "spot",
-  "key": "pt-fund.i1nygfoc"
+  "key": "pt-fund.izu1eax"
  },
  {
   "src": "photos/pads-1.webp",
@@ -523,13 +571,13 @@ export const PHOTO_USAGE = [
   "key": "pt-fit.i35pxrf"
  },
  {
-  "src": "photos/pads-2.webp",
+  "src": "photos/train-coaching.webp",
   "view": "pt",
   "page": "Personal training page",
   "place": "Technique & Skills",
   "url": "/pt#pt-skill",
   "kind": "spot",
-  "key": "pt-skill.i1nygfoc"
+  "key": "pt-skill.i130ng8e"
  },
  {
   "src": "photos/fight-ring.webp",
@@ -541,13 +589,13 @@ export const PHOTO_USAGE = [
   "key": "pt-camp.ia6s49u"
  },
  {
-  "src": "photos/pads-kick.webp",
+  "src": "photos/train-hero-ring.webp",
   "view": "pt",
   "page": "Personal training page",
   "place": "Two people. One coach. From £45.",
   "url": "/pt#pt-friend",
   "kind": "spot",
-  "key": "pt-friend.iqqlt4"
+  "key": "pt-friend.ioyduef"
  },
  {
   "src": "photos/pads-1.webp",
@@ -1281,7 +1329,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-1.webp",
+  "src": "photos/train-hero-bag.webp",
   "view": "brookmans-park",
   "page": "Brookmans Park page",
   "place": "Muay Thai near Brookmans Park",
@@ -1289,7 +1337,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-2.webp",
+  "src": "photos/train-hero-ring.webp",
   "view": "cuffley",
   "page": "Cuffley page",
   "place": "Muay Thai near Cuffley",
@@ -1297,7 +1345,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-kick.webp",
+  "src": "photos/train-hero-punch.webp",
   "view": "barnet",
   "page": "Barnet page",
   "place": "Muay Thai near Barnet",
@@ -1305,7 +1353,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-kick.webp",
+  "src": "photos/train-hero-pushkick.webp",
   "view": "hatfield",
   "page": "Hatfield page",
   "place": "Muay Thai near Hatfield",
@@ -1313,7 +1361,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/knee.webp",
+  "src": "photos/train-hero-kick.webp",
   "view": "borehamwood",
   "page": "Borehamwood page",
   "place": "Muay Thai near Borehamwood",
@@ -1369,7 +1417,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-2.webp",
+  "src": "photos/train-hero-bow.webp",
   "view": "radlett",
   "page": "Radlett page",
   "place": "Muay Thai near Radlett",
@@ -1393,7 +1441,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/wh2-dino-aaron-pads-knee-jay-watching.webp",
+  "src": "photos/train-hero-pushkick.webp",
   "view": "kickboxing",
   "page": "Kickboxing page",
   "place": "Kickboxing classes",
@@ -1401,7 +1449,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/wh2-dino-aaron-pads-jay-watching.webp",
+  "src": "photos/train-wide-wheelbarrow.webp",
   "view": "fitness",
   "page": "Fitness page",
   "place": "Muay Thai for fitness",
@@ -1417,7 +1465,7 @@ export const PHOTO_USAGE = [
   "kind": "fixed"
  },
  {
-  "src": "photos/pads-1.webp",
+  "src": "photos/train-wide-block.webp",
   "view": "self-defence",
   "page": "Self-defence page",
   "place": "Self-defence through Muay Thai",

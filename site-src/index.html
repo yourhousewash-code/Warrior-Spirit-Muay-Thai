@@ -800,6 +800,10 @@ body:has(#menu.open) .wafab{display:none}
   .shots figure{margin:0 0 4px;break-inside:avoid}
   .shots img{display:block;width:100%;height:auto}
   @media (max-width:760px){.shots{columns:2}}
+  /* 16 slides: let the dots narrow so all of them fit */
+  .dots{left:auto;max-width:calc(100% - 24px)}
+  @media (max-width:760px){.dots{gap:4px}.dots button{width:18px;flex:1 1 0;min-width:0}}
+  @media (min-width:761px) and (max-width:1400px){.dots{gap:5px}.dots button{width:16px}}
 </style>
 </head>
 <body>
@@ -869,6 +873,12 @@ body:has(#menu.open) .wafab{display:none}
       <img src="photos/wh2-dino-punch-round.webp" alt="Dino lands a punch in round 2 at Warriors of Hope 2" loading="lazy" style="object-position:70% 40%">
       <img src="photos/wh2-dino-aaron-pads-knee-jay-watching.webp" alt="Aaron holding pads for a fighter's knee while Jay watches" loading="lazy" style="object-position:55% 45%">
       <img src="photos/pads-2.webp" alt="Jay taking a knee on the pads" loading="lazy" style="object-position:40% 40%">
+      <img src="photos/train-hero-kick.webp" alt="Kick caught on the body shield in front of the Warrior Spirit banner" loading="lazy" style="object-position:50% 20%">
+      <img src="photos/train-hero-bow.webp" alt="Bowing together before training by the ring" loading="lazy" style="object-position:50% 40%">
+      <img src="photos/train-hero-punch.webp" alt="Long punch thrown in front of the Warrior Spirit banner" loading="lazy" style="object-position:50% 40%">
+      <img src="photos/train-hero-pushkick.webp" alt="Push kick in sparring" loading="lazy" style="object-position:50% 20%">
+      <img src="photos/train-hero-bag.webp" alt="Round kick on the heavy bag" loading="lazy" style="object-position:50% 40%">
+      <img src="photos/train-hero-ring.webp" alt="Sparring in the ring" loading="lazy" style="object-position:50% 40%">
     </div>
     <script>
     /* Shuffle the hero slides on every visit. Always start on a photo (not a video). */
@@ -1082,7 +1092,7 @@ body:has(#menu.open) .wafab{display:none}
         <article class="card kids"><div class="photo"><img src="photos/kids-coach.webp" alt="Coach with a young member in gloves" loading="lazy" style="object-position:50% 30%"><div class="lbl"><span>Ages 7–13</span><h3>Kids Muay Thai</h3></div></div><div class="body"><span class="when">Mon–Thu 5:30pm</span><p>Confidence, discipline and fitness for 7 to 13 year olds, in a safe and fun 50-minute class.</p></div></article>
       </div>
     </div>
-      <div class="wrap" style="margin-top:28px"><div class="stack head" style="margin-bottom:16px"><span class="kick">Find your programme</span></div><div class="progs"><a href="#kids-muay-thai"><img src="photos/kids-coach.webp" alt="" loading="lazy"><span><small>Ages 7–13</small><b>Kids Muay Thai</b></span></a><a href="#kickboxing"><img src="photos/pads-kick.webp" alt="" loading="lazy"><span><small>Kickboxing in Potters Bar</small><b>Kickboxing</b></span></a><a href="#fitness"><img src="photos/pads-1.webp" alt="" loading="lazy"><span><small>Get fight fit</small><b>Fitness</b></span></a><a href="#women"><img src="photos/pads-2.webp" alt="" loading="lazy"><span><small>Muay Thai for women</small><b>Women</b></span></a><a href="#self-defence"><img src="photos/pads-1.webp" alt="" loading="lazy"><span><small>Confidence when it counts</small><b>Self-defence</b></span></a></div><p class="tnote" style="margin-top:14px"><a href="#faq">Read the FAQ</a> · <a href="#fight-levels">Fight levels explained</a></p></div>
+      <div class="wrap" style="margin-top:28px"><div class="stack head" style="margin-bottom:16px"><span class="kick">Find your programme</span></div><div class="progs"><a href="#kids-muay-thai"><img src="photos/kids-coach.webp" alt="" loading="lazy"><span><small>Ages 7–13</small><b>Kids Muay Thai</b></span></a><a href="#kickboxing"><img src="photos/train-hero-pushkick.webp" alt="" loading="lazy"><span><small>Kickboxing in Potters Bar</small><b>Kickboxing</b></span></a><a href="#fitness"><img src="photos/train-wide-wheelbarrow.webp" alt="" loading="lazy"><span><small>Get fight fit</small><b>Fitness</b></span></a><a href="#women"><img src="photos/pads-2.webp" alt="" loading="lazy"><span><small>Muay Thai for women</small><b>Women</b></span></a><a href="#self-defence"><img src="photos/train-wide-block.webp" alt="" loading="lazy"><span><small>Confidence when it counts</small><b>Self-defence</b></span></a></div><p class="tnote" style="margin-top:14px"><a href="#faq">Read the FAQ</a> · <a href="#fight-levels">Fight levels explained</a></p></div>
   </section>
 
   <section class="band" id="timetable">
@@ -1144,7 +1154,7 @@ body:has(#menu.open) .wafab{display:none}
         <p class="legend2"><span class="meter" role="img" aria-label="Intensity 1 out of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span> <span>Intensity, from gentle to fight pace</span></p></div>
       <div class="ptcards">
         <article class="ptcard" id="pt-fund">
-          <div class="photo"><img src="photos/pads-2.webp" alt="" loading="lazy"><span class="pttag">Start here</span></div>
+          <div class="photo"><img src="photos/train-wide-block.webp" alt="Kick blocked with the gloves in sparring" loading="lazy"><span class="pttag">Start here</span></div>
           <div class="ptc">
             <div class="pthead"><h3>Fundamentals</h3><span class="meter" role="img" aria-label="Intensity 2 out of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
             <p class="best"><b>Best for</b> Complete beginners, nervous starters and anyone coming back after time off.</p>
@@ -1162,7 +1172,7 @@ body:has(#menu.open) .wafab{display:none}
           </div>
         </article>
         <article class="ptcard" id="pt-skill">
-          <div class="photo"><img src="photos/pads-2.webp" alt="" loading="lazy"><span class="pttag">Level up</span></div>
+          <div class="photo"><img src="photos/train-coaching.webp" alt="" loading="lazy"><span class="pttag">Level up</span></div>
           <div class="ptc">
             <div class="pthead"><h3>Technique & Skills</h3><span class="meter" role="img" aria-label="Intensity 4 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
             <p class="best"><b>Best for</b> Members who want to sharpen up, and anyone thinking about an interclub.</p>
@@ -1181,7 +1191,7 @@ body:has(#menu.open) .wafab{display:none}
         </article>
         </div>
       <article class="friend" id="pt-friend">
-        <div class="photo"><img src="photos/pads-kick.webp" alt="Two members training together" loading="lazy"></div>
+        <div class="photo"><img src="photos/train-hero-ring.webp" alt="Two members sparring in the ring" loading="lazy"></div>
         <div class="fr">
           <span class="kick">Train with a friend</span>
           <h3>Two people. One coach. From £45.</h3>
@@ -1723,7 +1733,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="brookmans-park" data-title="Muay Thai &amp; Kickboxing near Brookmans Park | Warrior Spirit" data-desc="Muay Thai and kickboxing classes for Brookmans Park at Warrior Spirit, Potters Bar. Beginners, kids, fitness, PT and fight team." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/pads-1.webp" alt="">
+    <img class="cover" src="photos/train-hero-bag.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#areas">← Areas we cover</a>
       <span class="kick">Close by · About 5 min</span>
@@ -1756,7 +1766,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="cuffley" data-title="Muay Thai &amp; Kickboxing near Cuffley | Warrior Spirit" data-desc="Muay Thai and kickboxing classes for Cuffley at Warrior Spirit, Potters Bar. Beginners, kids, fitness, PT and fight team." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/pads-2.webp" alt="">
+    <img class="cover" src="photos/train-hero-ring.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#areas">← Areas we cover</a>
       <span class="kick">Close by · About 10 min</span>
@@ -1789,7 +1799,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="barnet" data-title="Muay Thai &amp; Kickboxing near Barnet | Warrior Spirit" data-desc="Muay Thai and kickboxing classes for Barnet at Warrior Spirit, Potters Bar. Beginners, kids, fitness, PT and fight team." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/pads-kick.webp" alt="">
+    <img class="cover" src="photos/train-hero-punch.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#areas">← Areas we cover</a>
       <span class="kick">Close by · About 10–15 min</span>
@@ -1822,7 +1832,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="hatfield" data-title="Muay Thai &amp; Kickboxing near Hatfield | Warrior Spirit" data-desc="Muay Thai and kickboxing classes for Hatfield at Warrior Spirit, Potters Bar. Beginners, kids, fitness, PT and fight team." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/pads-kick.webp" alt="">
+    <img class="cover" src="photos/train-hero-pushkick.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#areas">← Areas we cover</a>
       <span class="kick">Worth the drive · About 15 min</span>
@@ -1855,7 +1865,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="borehamwood" data-title="Muay Thai &amp; Kickboxing near Borehamwood | Warrior Spirit" data-desc="Muay Thai and kickboxing classes for Borehamwood at Warrior Spirit, Potters Bar. Beginners, kids, fitness, PT and fight team." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/knee.webp" alt="">
+    <img class="cover" src="photos/train-hero-kick.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#areas">← Areas we cover</a>
       <span class="kick">Worth the drive · About 15 min</span>
@@ -2086,7 +2096,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="radlett" data-title="Muay Thai &amp; Kickboxing near Radlett | Warrior Spirit" data-desc="Muay Thai and kickboxing classes for Radlett at Warrior Spirit, Potters Bar. Beginners, kids, fitness, PT and fight team." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/pads-2.webp" alt="">
+    <img class="cover" src="photos/train-hero-bow.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#areas">← Areas we cover</a>
       <span class="kick">Worth the drive · About 15 min</span>
@@ -2173,7 +2183,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="kickboxing" data-title="Kickboxing Classes in Potters Bar | Warrior Spirit Muay Thai" data-desc="Kickboxing classes in Potters Bar for beginners and fitness. Learn Muay Thai, the most complete form of kickboxing." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/wh2-dino-aaron-pads-knee-jay-watching.webp" alt="" style="object-position:60% 45%">
+    <img class="cover" src="photos/train-hero-pushkick.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#classes">← Classes</a>
       <span class="kick">Kickboxing in Potters Bar</span>
@@ -2194,7 +2204,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="fitness" data-title="Kickboxing Fitness Classes, Potters Bar | Warrior Spirit" data-desc="Get fit with Muay Thai and kickboxing in Potters Bar. Pad work, bag work and conditioning, no sparring needed." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/wh2-dino-aaron-pads-jay-watching.webp" alt="" style="object-position:60% 45%">
+    <img class="cover" src="photos/train-wide-wheelbarrow.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#classes">← Classes</a>
       <span class="kick">Get fight fit</span>
@@ -2236,7 +2246,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="self-defence" data-title="Self-Defence Classes in Potters Bar | Warrior Spirit" data-desc="Build real self-defence skills and confidence with Muay Thai in Potters Bar. Striking, clinch work and awareness." hidden>
   <section class="townhero">
-    <img class="cover" src="photos/pads-1.webp" alt="" style="object-position:50% 40%">
+    <img class="cover" src="photos/train-wide-block.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="#classes">← Classes</a>
       <span class="kick">Confidence when it counts</span>

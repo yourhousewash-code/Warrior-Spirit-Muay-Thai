@@ -801,6 +801,10 @@ body:has(#menu.open) .wafab{display:none}
   .shots figure{margin:0 0 4px;break-inside:avoid}
   .shots img{display:block;width:100%;height:auto}
   @media (max-width:760px){.shots{columns:2}}
+  /* 16 slides: let the dots narrow so all of them fit */
+  .dots{left:auto;max-width:calc(100% - 24px)}
+  @media (max-width:760px){.dots{gap:4px}.dots button{width:18px;flex:1 1 0;min-width:0}}
+  @media (min-width:761px) and (max-width:1400px){.dots{gap:5px}.dots button{width:16px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.warriorspiritmuaythai.co.uk/"},{"@type":"ListItem","position":2,"name":"Muay Thai & Kickboxing near Potters Bar","item":"https://www.warriorspiritmuaythai.co.uk/potters-bar"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there a Muay Thai gym in Potters Bar?","acceptedAnswer":{"@type":"Answer","text":"Yes. Warrior Spirit is a Muay Thai and kickboxing gym in Potters Bar with classes for beginners, kids, fitness and fighters."}},{"@type":"Question","name":"Do you do kids Muay Thai in Potters Bar?","acceptedAnswer":{"@type":"Answer","text":"Yes. Kids Muay Thai runs Monday to Thursday at 5:30pm for ages 7 to 13, £65 a month."}}]}</script>

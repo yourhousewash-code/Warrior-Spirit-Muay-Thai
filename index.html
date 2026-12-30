@@ -801,6 +801,10 @@ body:has(#menu.open) .wafab{display:none}
   .shots figure{margin:0 0 4px;break-inside:avoid}
   .shots img{display:block;width:100%;height:auto}
   @media (max-width:760px){.shots{columns:2}}
+  /* 16 slides: let the dots narrow so all of them fit */
+  .dots{left:auto;max-width:calc(100% - 24px)}
+  @media (max-width:760px){.dots{gap:4px}.dots button{width:18px;flex:1 1 0;min-width:0}}
+  @media (min-width:761px) and (max-width:1400px){.dots{gap:5px}.dots button{width:16px}}
 </style>
 </head>
 <body>
@@ -870,6 +874,12 @@ body:has(#menu.open) .wafab{display:none}
       <img src="photos/wh2-dino-punch-round.webp" alt="Dino lands a punch in round 2 at Warriors of Hope 2" loading="lazy" style="object-position:70% 40%">
       <img src="photos/wh2-dino-aaron-pads-knee-jay-watching.webp" alt="Aaron holding pads for a fighter's knee while Jay watches" loading="lazy" style="object-position:55% 45%">
       <img src="photos/pads-2.webp" alt="Jay taking a knee on the pads" loading="lazy" style="object-position:40% 40%">
+      <img src="photos/train-hero-kick.webp" alt="Kick caught on the body shield in front of the Warrior Spirit banner" loading="lazy" style="object-position:50% 20%">
+      <img src="photos/train-hero-bow.webp" alt="Bowing together before training by the ring" loading="lazy" style="object-position:50% 40%">
+      <img src="photos/train-hero-punch.webp" alt="Long punch thrown in front of the Warrior Spirit banner" loading="lazy" style="object-position:50% 40%">
+      <img src="photos/train-hero-pushkick.webp" alt="Push kick in sparring" loading="lazy" style="object-position:50% 20%">
+      <img src="photos/train-hero-bag.webp" alt="Round kick on the heavy bag" loading="lazy" style="object-position:50% 40%">
+      <img src="photos/train-hero-ring.webp" alt="Sparring in the ring" loading="lazy" style="object-position:50% 40%">
     </div>
     <script>
     /* Shuffle the hero slides on every visit. Always start on a photo (not a video). */

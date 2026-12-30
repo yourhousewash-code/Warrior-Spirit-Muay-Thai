@@ -801,6 +801,10 @@ body:has(#menu.open) .wafab{display:none}
   .shots figure{margin:0 0 4px;break-inside:avoid}
   .shots img{display:block;width:100%;height:auto}
   @media (max-width:760px){.shots{columns:2}}
+  /* 16 slides: let the dots narrow so all of them fit */
+  .dots{left:auto;max-width:calc(100% - 24px)}
+  @media (max-width:760px){.dots{gap:4px}.dots button{width:18px;flex:1 1 0;min-width:0}}
+  @media (min-width:761px) and (max-width:1400px){.dots{gap:5px}.dots button{width:16px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.warriorspiritmuaythai.co.uk/"},{"@type":"ListItem","position":2,"name":"1-to-1 Muay Thai & PT in Potters Bar","item":"https://www.warriorspiritmuaythai.co.uk/pt"}]}</script>
 </head>
@@ -870,7 +874,7 @@ body:has(#menu.open) .wafab{display:none}
         <p class="legend2"><span class="meter" role="img" aria-label="Intensity 1 out of 5"><i class="on"></i><i></i><i></i><i></i><i></i></span> <span>Intensity, from gentle to fight pace</span></p></div>
       <div class="ptcards">
         <article class="ptcard" id="pt-fund">
-          <div class="photo"><img src="photos/pads-2.webp" alt="" loading="lazy"><span class="pttag">Start here</span></div>
+          <div class="photo"><img src="photos/train-wide-block.webp" alt="Kick blocked with the gloves in sparring" loading="lazy"><span class="pttag">Start here</span></div>
           <div class="ptc">
             <div class="pthead"><h3>Fundamentals</h3><span class="meter" role="img" aria-label="Intensity 2 out of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
             <p class="best"><b>Best for</b> Complete beginners, nervous starters and anyone coming back after time off.</p>
@@ -888,7 +892,7 @@ body:has(#menu.open) .wafab{display:none}
           </div>
         </article>
         <article class="ptcard" id="pt-skill">
-          <div class="photo"><img src="photos/pads-2.webp" alt="" loading="lazy"><span class="pttag">Level up</span></div>
+          <div class="photo"><img src="photos/train-coaching.webp" alt="" loading="lazy"><span class="pttag">Level up</span></div>
           <div class="ptc">
             <div class="pthead"><h3>Technique & Skills</h3><span class="meter" role="img" aria-label="Intensity 4 out of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
             <p class="best"><b>Best for</b> Members who want to sharpen up, and anyone thinking about an interclub.</p>
@@ -907,7 +911,7 @@ body:has(#menu.open) .wafab{display:none}
         </article>
         </div>
       <article class="friend" id="pt-friend">
-        <div class="photo"><img src="photos/pads-kick.webp" alt="Two members training together" loading="lazy"></div>
+        <div class="photo"><img src="photos/train-hero-ring.webp" alt="Two members sparring in the ring" loading="lazy"></div>
         <div class="fr">
           <span class="kick">Train with a friend</span>
           <h3>Two people. One coach. From £45.</h3>

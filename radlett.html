@@ -801,6 +801,10 @@ body:has(#menu.open) .wafab{display:none}
   .shots figure{margin:0 0 4px;break-inside:avoid}
   .shots img{display:block;width:100%;height:auto}
   @media (max-width:760px){.shots{columns:2}}
+  /* 16 slides: let the dots narrow so all of them fit */
+  .dots{left:auto;max-width:calc(100% - 24px)}
+  @media (max-width:760px){.dots{gap:4px}.dots button{width:18px;flex:1 1 0;min-width:0}}
+  @media (min-width:761px) and (max-width:1400px){.dots{gap:5px}.dots button{width:16px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.warriorspiritmuaythai.co.uk/"},{"@type":"ListItem","position":2,"name":"Muay Thai & Kickboxing near Radlett","item":"https://www.warriorspiritmuaythai.co.uk/radlett"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How far is Warrior Spirit from Radlett?","acceptedAnswer":{"@type":"Answer","text":"About 15 minutes by car via Shenley."}},{"@type":"Question","name":"Do you run kids classes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Ages 7 to 13, Monday to Thursday at 5:30pm."}}]}</script>
@@ -883,7 +887,7 @@ body:has(#menu.open) .wafab{display:none}
 
 <div class="view" data-view="radlett" data-title="Muay Thai &amp; Kickboxing near Radlett | Warrior Spirit" data-desc="Muay Thai and kickboxing classes for Radlett at Warrior Spirit, Potters Bar. Beginners, kids, fitness, PT and fight team.">
   <section class="townhero">
-    <img class="cover" src="photos/pads-2.webp" alt="">
+    <img class="cover" src="photos/train-hero-bow.webp" alt="">
     <div class="wrap"><div class="stack">
       <a class="crumb" href="/areas">← Areas we cover</a>
       <span class="kick">Worth the drive · About 15 min</span>
