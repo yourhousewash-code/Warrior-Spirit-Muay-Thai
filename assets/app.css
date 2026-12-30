@@ -16,6 +16,7 @@ img{max-width:100%;display:block}
 .brand b{font:900 22px/1 var(--display);text-transform:uppercase}
 .toplinks{display:flex;gap:16px;align-items:center;font:700 14px var(--cond);letter-spacing:.12em;text-transform:uppercase}
 .toplinks a,.toplinks button{color:var(--muted);text-decoration:none;background:none;border:0;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;padding:0}
+@media (max-width:760px){.toplinks a,.toplinks button{display:inline-flex;align-items:center;min-height:44px}}
 .toplinks a:hover,.toplinks button:hover{color:var(--bone)}
 main{padding-block:36px 80px}
 h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.92;margin:0;text-wrap:balance}
