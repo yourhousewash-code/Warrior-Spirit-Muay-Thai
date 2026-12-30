@@ -1188,6 +1188,9 @@ body:has(#menu.open) .wafab{display:none}
     document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
     document.querySelectorAll('.post').forEach(function(p){p.hidden=!(f==='all'||p.getAttribute('data-cat')===f)});
   })});
+  /* the whole blog card opens it; an open card is left alone so reading or selecting text never shuts it */
+  document.querySelectorAll('.post').forEach(function(p){var b=p.querySelector('.readbtn');if(!b)return;p.style.cursor='pointer';
+    p.addEventListener('click',function(e){if(e.target.closest('a,button,video,input,select,textarea')||b.getAttribute('aria-expanded')==='true'||String(window.getSelection()))return;b.click()})});
   document.querySelectorAll('.readbtn').forEach(function(b){b.addEventListener('click',function(){
     var post=b.closest('.post');
     if(b.hasAttribute('data-play')){var v=post.querySelector('video');if(v.paused){v.muted=false;v.play().catch(function(){});b.textContent='Pause clip'}else{v.pause();b.textContent='Play clip'}return}

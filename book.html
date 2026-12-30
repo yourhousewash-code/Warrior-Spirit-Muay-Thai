@@ -64,24 +64,25 @@
         <button type="button" data-coach="" aria-pressed="true"><div class="any">Any</div><span>Any coach</span></button>
       </div>
       <div id="coachInfo" class="coachinfo"></div>
+      <p class="empty" id="metaMsg" role="status">Loading coaches and times…</p>
     </section>
 
-    <section class="panel step">
+    <section class="panel step" data-wait hidden>
       <h2><i>2</i>What do you want to work on?</h2>
       <div class="opts" id="types"></div>
     </section>
 
-    <section class="panel step">
+    <section class="panel step" data-wait hidden>
       <h2><i>3</i>Who’s training?</h2>
       <div class="opts" id="formats"></div>
     </section>
 
-    <section class="panel step">
+    <section class="panel step" data-wait hidden>
       <h2><i>4</i>How long?</h2>
       <div class="opts" id="durations"></div>
     </section>
 
-    <section class="panel step">
+    <section class="panel step" data-wait hidden>
       <h2><i>5</i>Choose a time</h2>
       <div id="slots"><p class="empty">Loading times…</p></div>
     </section>
@@ -181,7 +182,9 @@ function priceText(f, m) {
 
 async function loadMeta() {
   try { state.meta = await api(`/api/pt?action=open&mins=${state.mins}&format=${state.format}`); }
-  catch (err) { $('#slots').innerHTML = `<p class="err">${esc(err.message)}</p>`; return; }
+  catch (err) { $('#metaMsg').className = 'err'; $('#metaMsg').textContent = err.message; return; }
+  $('#metaMsg').hidden = true;
+  document.querySelectorAll('[data-wait]').forEach(x => x.hidden = false);
   if (!state.meta.types[state.type]) state.type = 'fundamentals';
   if (state.coach && !state.meta.coaches.some(c => c.id === state.coach)) state.coach = '';
   $('#coaches').innerHTML = `<button type="button" data-coach="" aria-pressed="true"><div class="any">Any</div><span>Any coach<small class="cr">Whoever’s free</small><small class="cf">from ${money(Math.min(...state.meta.coaches.map(c => c.from || 999)))}</small></span></button>` +
