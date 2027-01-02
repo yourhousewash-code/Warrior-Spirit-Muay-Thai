@@ -342,6 +342,7 @@ Dates come from the repo history and chats. "Chat, date not recorded" means the 
 | 30 Dec 2026 | Photos published as b9cd068. Learnt on the live site: the home carousel comes from the owners' saved list (coach area, Photos hub, Homepage carousel), which replaces the built-in slides, so the six new training slides do not show there until an owner adds them in the hub. Changing the built-in slides alone has no effect on the live home page. |
 | 31 Dec 2026 | The six training slides added to the saved home carousel (Steve signed in as owner and asked for it in the chat; same save the coach area's "Add to carousel" button makes). Live: 16 slides, the earlier 10 unchanged. To remove any: coach area, Photos hub, Homepage carousel. |
 | 1 Jan 2027 | UX item 14 (branch `ux-wafab-2027-01-01`, not live): on phones the floating WhatsApp button hides while scrolling down and returns on scrolling up (and shows at the top), so it no longer sits over headings and table links while reading. |
+| 2 Jan 2027 | Dependency warnings (branch `deps-audit-2027-01-02`, not live): `npm audit` showed 1 critical, 5 high, 2 moderate. nodemailer pinned to 10.6.11, sharp to 0.35.6, zod forced to 4.6.6 under @vercel/blob (an `overrides` line in package.json), cross-spawn and semver updated in the lock file; audit now shows none. Tested locally only: tests, a photo resize and a mail built without sending. Not tried against Vercel, Drive or the mail server. |
 
 ## 12. Still to decide
 
